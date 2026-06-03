@@ -22,7 +22,7 @@ def main():
 
     image_path, prompt = sys.argv[1], sys.argv[2]
 
-    device = sam3_mac.install(verbose=True)
+    device = sam3_mac.install(device="cpu", verbose=True)
     print(f"sam3-mac ready on device={device}")
 
     t0 = time.perf_counter()
